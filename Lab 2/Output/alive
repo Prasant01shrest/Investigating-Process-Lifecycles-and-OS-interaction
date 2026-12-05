@@ -1,0 +1,12 @@
+// complining the code
+gcc alive.c -o alive 
+
+//Runs in the background for 30s
+./alive
+I am starting...
+I am finished.
+
+//finding the alive running process
+ps aux | grep alive
+zeno       21859  0.0  0.0   3136  1904 pts/0    S<+  17:41   0:00 ./alive
+zeno       21955  0.0  0.0   7232  2820 pts/1    S<+  17:41   0:00 grep --color=auto alive
