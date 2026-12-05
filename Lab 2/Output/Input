@@ -1,0 +1,7 @@
+//Compining the code
+gcc input.c -o input
+
+//RUnning the process
+./input
+Enter your name: Zeno //Terminal INteraction
+Hello, Zeno! Welcome to OS Class.
