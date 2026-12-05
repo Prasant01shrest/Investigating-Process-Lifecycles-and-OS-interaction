@@ -1,0 +1,14 @@
+// Compining the code 
+gcc exit.c -o exit
+
+//Running the process
+// Positive Scenario
+./exit
+Enter a number (positive for success,negative for fail): 5
+Success
+
+//Negative Scenario
+Enter a number (positive for success,negative for fail): -5
+Failure
+
+
