@@ -1,0 +1,13 @@
+//compiling th4e code
+gcc identity.c -o identity
+
+// Running the task in the background
+./identity
+My PID is: 130555
+My Parent PID is: 20439
+Sleeping for 20 seconds...
+
+// verifying the identity.c with the OS ps command
+ps -p 130555 -o pid,ppid,cmd
+    PID    PPID CMD
+130555   20439 ./identity
